@@ -1,37 +1,25 @@
-### Hi there, I'm Shreekar 👋
+### Hi, I'm Shreekar 👋
 
-I'm a Computer Science student at **IIT Jodhpur** with a deep passion for system software development, low-level systems, and computer architecture.
+CS student at **IIT Jodhpur**. I like systems software, low-level stuff, and lately, trading systems.
 
----
+### What I'm working on
 
-### My Core Focus: Systems Software
+**[Quantropy](https://quantropy-labs.github.io/)**: an algorithmic trading system for the Indian market (NSE and BSE). It does strategy research, backtests, market replay and paper trading, all from one web dashboard. Most of my time goes into the execution side: order handling, risk checks, and keeping the book correct when the broker or network fails.
+Python, FastAPI, Angular, Redis, PostgreSQL
 
-My main interest is building and understanding systems from the ground up.
+### Other things I've built
 
-* **Building My Own 32-bit OS (OSOS)**
-    * I'm writing a 32-bit kernel from scratch in **C++** and **x86 Assembly**.
-    * This involves implementing core components like the GDT/IDT, a hardware interrupt manager, and keyboard/mouse drivers.
-    * I'm also developing my own custom C++ kernel libraries (e.g., `kiostream`, `kmemory`).
+- **OSOS**: a 32-bit OS from scratch in C++ and x86 assembly, with its own GDT/IDT, interrupt handling, keyboard/mouse drivers and small kernel libraries
+- **MIPS processor**: single-cycle, designed and simulated in Logisim
+- **Smart cab allocation**: real-time web app with Flask, WebSockets and OpenStreetMap
+- **ML projects**: a self-driving model for GTA V (TensorFlow) and a movie recommender based on emotions (PyTorch)
 
-* **Building a MIPS Processor**
-    * I designed and simulated a single-cycle MIPS processor in Logisim.
-    * This included architecting all core components like the 32-bit ALU, Register File, datapath, and a combinational Control Unit.
+**Daily tools:** Linux, Git, GDB, Docker, make
 
-### A Glimpse at My Other Work
+### Outside of code
 
-While low-level C++ and Assembly are my main focus, I've also applied my skills to other areas of software:
+I play the flute (performed at Inter-IIT) and make music in FL Studio.
 
-* **Machine Learning:** I've built an autonomous driving model for GTA V using TensorFlow and an emotion-based movie recommender using NLP Transformers and PyTorch.
-* **Web Development:** I engineered a real-time Smart Cab Allocation system, a web app featuring WebSockets, Flask, and OpenStreetMap integration.
-* **Core Toolkit:** Across these projects, my go-to tools include **Linux**, **Git**, **GDB**, **Docker**, and **make**.
-### Outside of Code
+### Reach me
 
-When I'm not debugging my kernel, I'm an active **flautist** (performing at events like Inter-IIT) and a **music producer** using FL Studio.
-
----
-
-### How to reach me
-
-* **Email:** `shreekar1069@gmail.com`
-* **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/shreekar1069/)
-* **Portfolio:** [My portfolio](https://shreekar2005.github.io/)
+[Email](mailto:shreekar1069@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shreekar1069/) · [Portfolio](https://shreekar2005.github.io/)
